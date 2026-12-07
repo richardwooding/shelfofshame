@@ -3,11 +3,11 @@ module github.com/richardwooding/shelfofshame
 go 1.27.0
 
 require (
-	github.com/alecthomas/kong v1.16.1
-	github.com/charmbracelet/lipgloss v1.1.0
+	github.com/alecthomas/kong v1.17.0
+	github.com/charmbracelet/lipgloss v1.1.1
 	github.com/cucumber/godog v0.16.0
 	github.com/henvic/httpretty v0.2.0
-	github.com/modelcontextprotocol/go-sdk v1.8.0
+	github.com/modelcontextprotocol/go-sdk v1.9.0
 	github.com/muesli/termenv v0.16.0
 	github.com/pborman/indent v1.2.1
 	github.com/seborama/govcr/v15 v15.3.0
